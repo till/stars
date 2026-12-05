@@ -1381,7 +1381,7 @@
 ## PHP 
 
 - [Paymenter/Paymenter](https://github.com/Paymenter/Paymenter) - Free and open-source webshop solution for hostings
-- [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - tirreno is an open-source framework for in-house security. Event tracking, risk scoring and threat detection for your system.
+- [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - tirreno is your product's security layer. Event tracking, risk scoring and threat detection for your system.
 - [rtckit/eqivo](https://github.com/rtckit/eqivo) - :telephone_receiver: Open Source Telephony API Platform
 - [laminas/laminas-stdlib](https://github.com/laminas/laminas-stdlib) - SPL extensions, array utilities, error handlers, and more
 - [clue/framework-x](https://github.com/clue/framework-x) - Framework X – the simple and fast micro framework for building reactive web applications that run anywhere.
@@ -1980,7 +1980,7 @@
 - [raphaelcohn/swaddle](https://github.com/raphaelcohn/swaddle) - swaddle creates RPM, Deb and tarball packages using shell script. Everything you need to package is in Source Control in simple directories. No rpminfo cruft, no DEB makefile hell. No Python, Ruby, Pe
 - [wwestenbrink/vagrant-opsworks](https://github.com/wwestenbrink/vagrant-opsworks) - Build vagrant box for developing cookbooks in AWS opsworks
 - [progrium/gitreceive](https://github.com/progrium/gitreceive) - Easily accept and handle arbitrary git pushes
-- [netresearch/git-client-hooks](https://github.com/netresearch/git-client-hooks) - precommit and commit message hooks
+- [lufox-digital/git-client-hooks](https://github.com/lufox-digital/git-client-hooks) - precommit and commit message hooks
 - [dflydev/git-subsplit](https://github.com/dflydev/git-subsplit) - Automate and simplify the process of managing one-way read-only subtree splits.
 - [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles) - :wrench: .files, including ~/.macos — sensible hacker defaults for macOS
 - [till/bigcouch-port](https://github.com/till/bigcouch-port) - 
