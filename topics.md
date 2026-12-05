@@ -2518,7 +2518,7 @@
 - [agentsea/nebulous](https://github.com/agentsea/nebulous) - A globally distributed container orchestrator
 - [rzane/docker2exe](https://github.com/rzane/docker2exe) - Convert a Docker image to an executable
 - [oxidecomputer/progenitor](https://github.com/oxidecomputer/progenitor) - An OpenAPI client generator
-- [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - tirreno is an open-source framework for in-house security. Event tracking, risk scoring and threat detection for your system.
+- [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - tirreno is your product's security layer. Event tracking, risk scoring and threat detection for your system.
 - [operasoftware/cnpg-plugin-pgbackrest](https://github.com/operasoftware/cnpg-plugin-pgbackrest) - pgBackRest CNPG-I backup plugin
 - [jlfwong/speedscope](https://github.com/jlfwong/speedscope) - 🔬 A fast, interactive web-based viewer for performance profiles.
 - [microsoft/BitNet](https://github.com/microsoft/BitNet) - Official inference framework for 1-bit LLMs
@@ -3150,7 +3150,7 @@
 - [asm89/twig-cache-extension](https://github.com/asm89/twig-cache-extension) - The missing cache extension for Twig. Caching template fragments with Twig.
 - [nodejitsu/haibu-api](https://github.com/nodejitsu/haibu-api) - A collection of client wrappers for haibu's core api
 - [sbisbee/sag](https://github.com/sbisbee/sag) - A simple but powerful PHP library for talking to CouchDB.
-- [netresearch/git-client-hooks](https://github.com/netresearch/git-client-hooks) - precommit and commit message hooks
+- [lufox-digital/git-client-hooks](https://github.com/lufox-digital/git-client-hooks) - precommit and commit message hooks
 - [kenhub/giraffe](https://github.com/kenhub/giraffe) - Giraffe - a graphite dashboard with a long neck
 - [bleskes/sense_old](https://github.com/bleskes/sense_old) - a json aware ElasticSearch front end
 - [facebookarchive/FBMock](https://github.com/facebookarchive/FBMock) - PHP Mocks Framework
