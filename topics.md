@@ -2421,6 +2421,8 @@
 
 ## others 
 
+- [elevenmessenger/messenger](https://github.com/elevenmessenger/messenger) - 
+- [runway-templates/couchdb](https://github.com/runway-templates/couchdb) - CouchDB template for Runway.
 - [lstoll/icloud-keys](https://github.com/lstoll/icloud-keys) - Keys in iCloud Keychain for macOS: an age plugin and an SSH agent with per-key Touch ID policies.
 - [hostwithquantum/first-deploy](https://github.com/hostwithquantum/first-deploy) - A placeholder for new Runway apps
 - [deutschland-schild/schild](https://github.com/deutschland-schild/schild) - Schild Gateway: Open-Source-Firewall für Websites. Reverse-Proxy mit WAF (Caddy, Coraza, OWASP CRS), Verhaltensregeln, Rate-Limits und Dashboard. Selbst gehostet, MIT.
