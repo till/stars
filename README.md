@@ -475,7 +475,7 @@
 - [firecracker-microvm/firecracker-go-sdk](https://github.com/firecracker-microvm/firecracker-go-sdk) - An SDK in Go for the Firecracker microVM API
 - [updatecli/updatecli](https://github.com/updatecli/updatecli) - A Declarative Update Policy Engine
 - [hostwithquantum/ghcr-janitor](https://github.com/hostwithquantum/ghcr-janitor) - ghcr-janitor deletes container images that have a `pr-` prefix.
-- [lstoll/passidp](https://github.com/lstoll/passidp) - 
+- [lstoll/passidp](https://github.com/lstoll/passidp) - Passkey/webauthn OIDC IDP
 - [apple/pkl-go-examples](https://github.com/apple/pkl-go-examples) - Examples for using Pkl within Go applications
 - [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server & Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more
 - [mikespook/gearman-go](https://github.com/mikespook/gearman-go) - This package is a Gearman API for Golang. It was implemented a native protocol for both worker and client API.
