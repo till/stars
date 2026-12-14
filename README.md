@@ -252,6 +252,7 @@
 
 ## Go 
 
+- [Luzilla/ory-kratos](https://github.com/Luzilla/ory-kratos) - [fork] Fork of ory/kratos with updated dependencies.
 - [elevenmessenger/messenger](https://github.com/elevenmessenger/messenger) - 
 - [lstoll/icloud-keys](https://github.com/lstoll/icloud-keys) - Keys in iCloud Keychain for macOS: an age plugin and an SSH agent with per-key Touch ID policies.
 - [franticplant/nanovm-tailscale-gateway](https://github.com/franticplant/nanovm-tailscale-gateway) - Minimal, immutable Tailscale subnet-routing appliance built on Nanos for microVM deployments.
