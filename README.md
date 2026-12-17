@@ -395,7 +395,7 @@
 - [release-argus/Argus](https://github.com/release-argus/Argus) - Argus is a lightweight monitor to notify of new software releases via Gotify/Slack/other messages and/or WebHooks.
 - [BooleanCat/go-functional](https://github.com/BooleanCat/go-functional) - go-functional is a library of iterators to augment the standard library
 - [anatol/booster](https://github.com/anatol/booster) - Fast and secure initramfs generator
-- [open-cluster-management-io/ocm](https://github.com/open-cluster-management-io/ocm) - Core components in the OCM project. Report here if you found any issues in OCM.
+- [open-cluster-management-io/ocm](https://github.com/open-cluster-management-io/ocm) - Core components for the OCM CNCF Incubating project. Report any OCM issues here.
 - [DataDog/orchestrion](https://github.com/DataDog/orchestrion) - Automatic compile-time instrumentation of Go code
 - [ergochat/ergo](https://github.com/ergochat/ergo) - A modern IRC server (daemon/ircd) written in Go.
 - [zxsdotch/aws-nitro-enclave-foobar-service](https://github.com/zxsdotch/aws-nitro-enclave-foobar-service) - A sample service which runs inside an AWS Nitro enclave.
@@ -1816,6 +1816,7 @@
 
 ## Rust 
 
+- [Govcraft/missive](https://github.com/Govcraft/missive) - A fast, self-hostable webmail client built with Rust and the JMAP protocol
 - [prometheus/scrape.rs](https://github.com/prometheus/scrape.rs) - [EXPERIMENTAL] Prometheus and OpenMetrics scraping, service discovery, relabeling, and exposition format decoding in Rust.
 - [trifectatechfoundation/statime](https://github.com/trifectatechfoundation/statime) - A full-featured time synchronization daemon, including Network Time Protocol, NTS and CSPTP support.
 - [hewigovens/jayjay](https://github.com/hewigovens/jayjay) - A native macOS GUI for Jujutsu (jj) — DAG graph, side-by-side diffs, interdiff, conflict resolution. Built with Rust + SwiftUI.
