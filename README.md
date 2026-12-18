@@ -802,7 +802,7 @@
 - [iawia002/lux](https://github.com/iawia002/lux) - 👾 Fast and simple video download library and CLI tool written in Go
 - [cloudflare/sciuro](https://github.com/cloudflare/sciuro) - Alertmanager to Kubernetes Node conditions bridge
 - [ent/ent](https://github.com/ent/ent) - An entity framework for Go
-- [fleetdm/fleet](https://github.com/fleetdm/fleet) - Open device management
+- [fleetdm/fleet](https://github.com/fleetdm/fleet) - AI-native device management for every OS
 - [wagoodman/dive](https://github.com/wagoodman/dive) - A tool for exploring each layer in a docker image
 - [nektos/act](https://github.com/nektos/act) - Run your GitHub Actions locally 🚀
 - [migueleliasweb/go-github-mock](https://github.com/migueleliasweb/go-github-mock) - A library to aid unittesting code that uses Golang's Github SDK
@@ -1010,7 +1010,6 @@
 - [thisendout/kenv](https://github.com/thisendout/kenv) - Environment file injector for Kubernetes resources
 - [convox/syslog](https://github.com/convox/syslog) - Send CloudWatch Logs Securely to Syslog via a Lambda function
 - [convox/praxis](https://github.com/convox/praxis) - Convox Praxis: A framework for modern application infrastructure.
-- [mdsol/logspout-cloudwatch](https://github.com/mdsol/logspout-cloudwatch) - Logspout adapter for the AWS Cloudwatch Logs service
 - [github/gh-ost](https://github.com/github/gh-ost) - GitHub's Online Schema-migration Tool for MySQL
 - [openark/orchestrator](https://github.com/openark/orchestrator) - MySQL replication topology management and HA
 - [hyperhq/hyperd](https://github.com/hyperhq/hyperd) - HyperContainer Daemon
@@ -1816,6 +1815,7 @@
 
 ## Rust 
 
+- [zed-industries/gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 - [Govcraft/missive](https://github.com/Govcraft/missive) - A fast, self-hostable webmail client built with Rust and the JMAP protocol
 - [prometheus/scrape.rs](https://github.com/prometheus/scrape.rs) - [EXPERIMENTAL] Prometheus and OpenMetrics scraping, service discovery, relabeling, and exposition format decoding in Rust.
 - [trifectatechfoundation/statime](https://github.com/trifectatechfoundation/statime) - A full-featured time synchronization daemon, including Network Time Protocol, NTS and CSPTP support.
