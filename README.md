@@ -252,6 +252,8 @@
 
 ## Go 
 
+- [skydive-project/skydive](https://github.com/skydive-project/skydive) - An open source real-time network topology and protocols analyzer
+- [Tencent/LoopForge](https://github.com/Tencent/LoopForge) - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
 - [Luzilla/ory-kratos](https://github.com/Luzilla/ory-kratos) - [fork] Fork of ory/kratos with updated dependencies.
 - [elevenmessenger/messenger](https://github.com/elevenmessenger/messenger) - 
 - [lstoll/icloud-keys](https://github.com/lstoll/icloud-keys) - Keys in iCloud Keychain for macOS: an age plugin and an SSH agent with per-key Touch ID policies.
