@@ -252,6 +252,7 @@
 
 ## Go 
 
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [lstoll/kist](https://github.com/lstoll/kist) - Tink/Kubernetes-centric KMS
 - [engity-com/bifroest](https://github.com/engity-com/bifroest) - SSH server and gateway for standard SSH clients: OIDC Device Authorization, Docker/Kubernetes sessions, verifiable audit and recording.
 - [atoonk/teraplane](https://github.com/atoonk/teraplane) - A programmable data plane, written in Go
