@@ -253,6 +253,7 @@
 
 ## Go 
 
+- [peter-evans/patience](https://github.com/peter-evans/patience) - Go implementation of the Patience Diff algorithm
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [lstoll/kist](https://github.com/lstoll/kist) - Tink/Kubernetes-centric KMS
 - [engity-com/bifroest](https://github.com/engity-com/bifroest) - SSH server and gateway for standard SSH clients: OIDC Device Authorization, Docker/Kubernetes sessions, verifiable audit and recording.
@@ -749,7 +750,7 @@
 - [jung-kurt/gofpdf](https://github.com/jung-kurt/gofpdf) - A PDF document generator with high level support for text, drawing and images
 - [charmbracelet/wish](https://github.com/charmbracelet/wish) - Make SSH apps, just like that! 💫
 - [qax-os/excelize](https://github.com/qax-os/excelize) - Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets
-- [joeig/go-powerdns](https://github.com/joeig/go-powerdns) - PowerDNS API client for Go (community project)
+- [joeig/go-powerdns](https://github.com/joeig/go-powerdns) - PowerDNS API client library for Go (community project)
 - [strongdm/comply](https://github.com/strongdm/comply) - Compliance automation framework, focused on SOC2
 - [benbjohnson/litestream](https://github.com/benbjohnson/litestream) - Streaming replication for SQLite.
 - [hexops/vecty](https://github.com/hexops/vecty) - Vecty lets you build responsive and dynamic web frontends in Go using WebAssembly, competing with modern web frameworks like React & VueJS.
