@@ -1168,6 +1168,7 @@
 
 ## go 
 
+- [peter-evans/patience](https://github.com/peter-evans/patience) - Go implementation of the Patience Diff algorithm
 - [franticplant/nanovm-tailscale-gateway](https://github.com/franticplant/nanovm-tailscale-gateway) - Minimal, immutable Tailscale subnet-routing appliance built on Nanos for microVM deployments.
 - [git-pkgs/proxy](https://github.com/git-pkgs/proxy) - A lightweight caching proxy for package registries.
 - [akyriako/o7k](https://github.com/akyriako/o7k) - 🦎 OpenStack TUI To Manage Your Clouds In Style!
@@ -1277,7 +1278,7 @@
 - [segmentio/parquet-go](https://github.com/segmentio/parquet-go) - Go library to read/write Parquet files
 - [pixelbender/go-traceroute](https://github.com/pixelbender/go-traceroute) - Go implementation of concurrent traceroute on single socket
 - [qax-os/excelize](https://github.com/qax-os/excelize) - Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets
-- [joeig/go-powerdns](https://github.com/joeig/go-powerdns) - PowerDNS API client for Go (community project)
+- [joeig/go-powerdns](https://github.com/joeig/go-powerdns) - PowerDNS API client library for Go (community project)
 - [strongdm/comply](https://github.com/strongdm/comply) - Compliance automation framework, focused on SOC2
 - [hexops/vecty](https://github.com/hexops/vecty) - Vecty lets you build responsive and dynamic web frontends in Go using WebAssembly, competing with modern web frameworks like React & VueJS.
 - [h0ru5/apo](https://github.com/h0ru5/apo) - A.P.O. - "Authorized Personnel Only" is a minimalist OAuth IAM written in Go
@@ -1359,6 +1360,7 @@
 
 ## golang 
 
+- [peter-evans/patience](https://github.com/peter-evans/patience) - Go implementation of the Patience Diff algorithm
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [git-pkgs/proxy](https://github.com/git-pkgs/proxy) - A lightweight caching proxy for package registries.
 - [akyriako/o7k](https://github.com/akyriako/o7k) - 🦎 OpenStack TUI To Manage Your Clouds In Style!
@@ -2445,6 +2447,7 @@
 
 ## others 
 
+- [geomys/sandboxed-step](https://github.com/geomys/sandboxed-step) - A GitHub Action that runs a command in a gVisor sandbox
 - [lstoll/kist](https://github.com/lstoll/kist) - Tink/Kubernetes-centric KMS
 - [atoonk/teraplane](https://github.com/atoonk/teraplane) - A programmable data plane, written in Go
 - [Luzilla/ory-kratos](https://github.com/Luzilla/ory-kratos) - [fork] Fork of ory/kratos with updated dependencies.
@@ -2452,7 +2455,7 @@
 - [runway-templates/couchdb](https://github.com/runway-templates/couchdb) - CouchDB template for Runway.
 - [lstoll/icloud-keys](https://github.com/lstoll/icloud-keys) - Keys in iCloud Keychain for macOS: an age plugin and an SSH agent with per-key Touch ID policies.
 - [hostwithquantum/first-deploy](https://github.com/hostwithquantum/first-deploy) - A placeholder for new Runway apps
-- [deutschland-schild/schild](https://github.com/deutschland-schild/schild) - Schild Gateway: Open-Source-Firewall für Websites. Reverse-Proxy mit WAF (Caddy, Coraza, OWASP CRS), Verhaltensregeln, Rate-Limits und Dashboard. Selbst gehostet, MIT.
+- [deutschland-schild/schild](https://github.com/deutschland-schild/schild) - Grundschutz für Websites: gemeinnützig geplant, ohne Zentrale, Open Source. Pre-Alpha.
 - [prometheus/scrape.rs](https://github.com/prometheus/scrape.rs) - [EXPERIMENTAL] Prometheus and OpenMetrics scraping, service discovery, relabeling, and exposition format decoding in Rust.
 - [SystemFuchs/stalwart-apple-profile](https://github.com/SystemFuchs/stalwart-apple-profile) - Self-service Apple configuration profiles (.mobileconfig) for Stalwart mail server
 - [mixxor/eu-cloud-prices](https://github.com/mixxor/eu-cloud-prices) - 
